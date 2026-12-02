@@ -800,3 +800,6 @@ At the storage junction change Wall_10_End only; keep Wall_35_Before_D07 unchang
 
 
 > Furniture correction P4 (9 October 2026): use the current Room_Object_Placement.md/CSV. Egypt and Natural History graphics now avoid doors; the Security monitor strip clears its window; Egypt gains a west-wall photo. P3 cubicles remain, with the W08 glazing junction clarified in the guide. Shell unchanged.
+
+
+All Done!
